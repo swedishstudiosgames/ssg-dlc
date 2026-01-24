@@ -235,15 +235,18 @@ input[type="file"].qi {
 }
 
 /* --- Footer & Layout --- */
-section { float: left; }
-article { float: right; }
-section, article {
-    text-align: center;
+section {
+    float: left;
     width: 50%;
     height: auto;
-    background: #444;
-    margin: 48px auto;
-    display: grid;
+    margin: auto;
+}
+
+article {
+    float: right;
+    width: 50%;
+    height: auto;
+    margin: auto;
 }
 
 .ft {
@@ -251,6 +254,7 @@ section, article {
     float: left;
     text-align: center;
 }
+
 .ft a:hover { color: #333; }
 footer nav ul { display: inline-block; list-style-type: none; }
 
