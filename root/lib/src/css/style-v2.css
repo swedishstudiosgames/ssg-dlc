@@ -237,7 +237,7 @@ input[type="file"].qi {
 /* --- Footer & Layout --- */
 section { float: left; }
 article { float: right; }
-section article {
+section, article {
     text-align: center;
     width: 50%;
     height: auto;
